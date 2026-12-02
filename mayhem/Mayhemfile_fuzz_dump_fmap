@@ -1,0 +1,9 @@
+project: savantenvs/xgboost
+target: fuzz_dump_fmap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dump_fmap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dump_fmap
+    libfuzzer: true
+    timeout: 10

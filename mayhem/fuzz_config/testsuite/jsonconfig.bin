@@ -1,0 +1,1 @@
+ÿ{"learner":{"generic_param":{"seed":"3"},"gradient_booster":{"name":"gbtree","gbtree_train_param":{"tree_method":"approx"},"updater":[{"name":"grow_histmaker"}]},"learner_train_param":{"booster":"gbtree","objective":"reg:squarederror"},"objective":{"name":"reg:squarederror"}}}

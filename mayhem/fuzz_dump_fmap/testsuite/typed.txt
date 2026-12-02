@@ -1,0 +1,4 @@
+0 length q
+1 color c
+2 is_red i
+3 count int

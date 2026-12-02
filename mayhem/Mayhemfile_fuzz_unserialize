@@ -1,0 +1,11 @@
+project: savantenvs/xgboost
+target: fuzz_unserialize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_unserialize/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_unserialize
+    libfuzzer: true
+    # snapshot seeds are up to 15223 bytes; Mayhem's default 8192-byte cap would truncate them
+    max_length: 65536
+    timeout: 10

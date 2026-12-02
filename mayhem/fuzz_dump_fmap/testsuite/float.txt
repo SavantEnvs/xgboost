@@ -1,0 +1,4 @@
+0 f0 float
+1 f1 c
+2 f2 q
+3 f3 i

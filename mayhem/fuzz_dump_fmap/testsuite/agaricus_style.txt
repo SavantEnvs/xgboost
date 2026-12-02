@@ -1,0 +1,4 @@
+0	cap-shape=bell	i
+1	cap-shape=conical	c
+2	odor=none	i
+3	stalk-root=club	int
